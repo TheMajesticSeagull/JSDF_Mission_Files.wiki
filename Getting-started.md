@@ -51,4 +51,4 @@ Then open the editor which should be in the main menu, when that is loaded press
 
 ***
 
-## Happy editing! If you have any questions please message JoramD on steam.
+## Happy editing! If you have any questions please message Arrowea "Goatman" Whitehill on steam.
